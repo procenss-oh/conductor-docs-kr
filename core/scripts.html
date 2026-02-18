@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>스크립트 - Conductor 한글 문서</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="mobile-header">
+    <button class="menu-btn">☰</button>
+    <span style="margin-left:12px;font-weight:600;">Conductor 한글 문서</span>
+  </div>
+  <div class="sidebar-overlay"></div>
+  <nav class="sidebar"></nav>
+
+  <div class="main">
+    <div class="content">
+      <h1>스크립트</h1>
+      <p class="page-desc">반복 작업을 스크립트로 자동화</p>
+
+      <p>Conductor는 세 가지 종류의 스크립트를 통해 반복되는 작업을 자동화할 수 있습니다:</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>스크립트 종류</th>
+            <th>실행 시점</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>설정 스크립트 (Setup)</strong></td>
+            <td>워크스페이스 생성 시 실행</td>
+          </tr>
+          <tr>
+            <td><strong>실행 스크립트 (Run)</strong></td>
+            <td>우하단 "Run" 버튼 클릭 시 실행</td>
+          </tr>
+          <tr>
+            <td><strong>아카이브 스크립트 (Archive)</strong></td>
+            <td>워크스페이스 아카이브 시 실행</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>시작하기</h2>
+      <p>사이드바에서 저장소 이름을 클릭하여 <strong>저장소 설정(Repository Settings)</strong>에 접근합니다. Scripts 섹션에서 세 가지 스크립트를 모두 정의할 수 있습니다.</p>
+
+      <p>설정 예시:</p>
+      <ul>
+        <li>Setup: <code>npm install</code></li>
+        <li>Run: <code>npm run dev</code></li>
+      </ul>
+
+      <div class="callout callout-info">
+        <p>스크립트는 Conductor 환경 변수를 사용하며 <strong>zshell</strong>을 통해 실행됩니다.</p>
+      </div>
+
+      <h2>설정 스크립트 (Setup)</h2>
+      <p>git 파일이 복사된 후 새 워크스페이스 디렉토리 내에서 실행됩니다. 의존성 설치와 환경 파일 구성에 적합합니다.</p>
+
+      <h3>.env 파일 처리</h3>
+      <p>환경 파일은 심볼릭 링크(symlink)를 사용하는 것을 권장합니다:</p>
+      <pre><code>ln -s "$CONDUCTOR_ROOT_PATH/.env" .env</code></pre>
+
+      <h2>실행 스크립트 (Run)</h2>
+      <p>버튼 인터페이스에서 웹 서버, 애플리케이션, 테스트를 실행합니다.</p>
+      <p>예시:</p>
+      <pre><code>python3 -m http.server --port $CONDUCTOR_PORT</code></pre>
+
+      <h3>비동시(Nonconcurrent) 모드</h3>
+      <p>고급 설정에서 사용 가능하며, 동시 서버 실행이 불가능한 경우 새 스크립트 시작 전에 기존 실행 중인 스크립트를 종료합니다.</p>
+
+      <h2>아카이브 스크립트 (Archive)</h2>
+      <p>워크스페이스 아카이브 시 워크스페이스 디렉토리 외부의 리소스를 정리합니다.</p>
+      <p>예시:</p>
+      <pre><code>rm -rf "$HOME/Library/Application Support/com.conductor.app.dev.$CONDUCTOR_WORKSPACE_NAME"</code></pre>
+
+      <h2>팀과 스크립트 공유하기</h2>
+      <p>워크스페이스에 <code>conductor.json</code> 파일을 만들고 git에 커밋하면 팀원들과 스크립트를 공유할 수 있습니다.</p>
+
+      <div class="page-nav">
+        <a href="/core/mcp.html">
+          <span class="label">← 이전</span>
+          <span class="title">MCP 연동</span>
+        </a>
+        <a href="/core/slash-commands.html" style="text-align:right;">
+          <span class="label">다음 →</span>
+          <span class="title">슬래시 명령어</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/nav.js"></script>
+</body>
+</html>

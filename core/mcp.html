@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCP 연동 - Conductor 한글 문서</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="mobile-header">
+    <button class="menu-btn">☰</button>
+    <span style="margin-left:12px;font-weight:600;">Conductor 한글 문서</span>
+  </div>
+  <div class="sidebar-overlay"></div>
+  <nav class="sidebar"></nav>
+
+  <div class="main">
+    <div class="content">
+      <h1>MCP 연동</h1>
+      <p class="page-desc">외부 도구 및 데이터 소스 연결</p>
+
+      <p>Conductor는 <strong>Model Context Protocol (MCP)</strong>을 통해 외부 도구 및 데이터 소스에 연결할 수 있습니다. MCP 서버는 Claude Code에게 여러분의 도구, 데이터베이스, API에 대한 접근 권한을 부여합니다.</p>
+
+      <p>MCP에 대해 더 자세히 알아보려면 <a href="https://docs.anthropic.com/en/docs/claude-code/mcp" target="_blank">Anthropic 공식 문서</a>를 참고하세요.</p>
+
+      <h2>MCP 서버 추가하기</h2>
+      <p>Claude Code CLI를 사용하여 MCP 서버를 추가합니다:</p>
+      <pre><code>claude mcp add &lt;서버이름&gt; -s user -- &lt;명령어&gt; [인자...]</code></pre>
+
+      <p>예를 들어, Context7 (문서 검색용)을 추가하려면:</p>
+      <pre><code>claude mcp add context7 -s user -- npx -y @upstash/context7-mcp</code></pre>
+
+      <h2>추천 MCP 서버</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Context7</h3>
+          <p>문서 검색에 특화된 MCP 서버. 다양한 기술 문서를 빠르게 검색할 수 있습니다.</p>
+        </div>
+        <div class="card">
+          <h3>Linear</h3>
+          <p>이슈 관리용 MCP 서버. Linear의 이슈와 프로젝트를 Claude Code에서 직접 관리할 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="page-nav">
+        <a href="/core/diff-viewer.html">
+          <span class="label">← 이전</span>
+          <span class="title">디프 뷰어</span>
+        </a>
+        <a href="/core/scripts.html" style="text-align:right;">
+          <span class="label">다음 →</span>
+          <span class="title">스크립트</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/nav.js"></script>
+</body>
+</html>

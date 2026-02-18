@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>테스팅 - Conductor 한글 문서</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="mobile-header">
+    <button class="menu-btn">☰</button>
+    <span style="margin-left:12px;font-weight:600;">Conductor 한글 문서</span>
+  </div>
+  <div class="sidebar-overlay"></div>
+  <nav class="sidebar"></nav>
+
+  <div class="main">
+    <div class="content">
+      <h1>테스팅</h1>
+      <p class="page-desc">Conductor에서 자동 테스트 실행</p>
+
+      <p>워크스페이스에서 변경 사항을 만든 후, 두 가지 방법으로 테스트할 수 있습니다.</p>
+
+      <h2>실행 스크립트 (Run Scripts)</h2>
+      <p>Conductor의 <strong>실행 스크립트</strong>를 사용하면 Conductor UI의 버튼에서 웹 서버, 앱, 유닛 테스트를 쉽게 실행할 수 있습니다.</p>
+      <p><code>$CONDUCTOR_PORT</code> 환경 변수를 참조하면 여러 개발 서버를 동시에 실행할 수 있습니다. 자세한 내용은 <a href="/core/scripts.html">실행 스크립트 가이드</a>를 참고하세요.</p>
+
+      <h2>스포트라이트 테스팅 (Spotlight Testing)</h2>
+      <p>스포트라이트 테스팅은 변경 사항이 발생할 때마다 <strong>자동으로 워크스페이스의 변경 내용을 저장소 루트 디렉토리에 동기화</strong>합니다. Conductor 인터페이스에서 저장소 루트에 대한 터미널 접근 권한을 얻을 수 있습니다.</p>
+
+      <div class="callout callout-warning">
+        <p>스포트라이트 테스팅은 <strong>실험적 기능</strong>이며, 설정(Settings)에서 활성화해야 합니다.</p>
+      </div>
+
+      <h2>비교 가이드</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>기준</th>
+            <th>실행 스크립트</th>
+            <th>스포트라이트 테스팅</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>동시 테스트</td>
+            <td>여러 워크스페이스 가능</td>
+            <td>한 번에 하나만 가능</td>
+          </tr>
+          <tr>
+            <td>디렉토리 요구사항</td>
+            <td>여러 디렉토리에서 호환 필요</td>
+            <td>루트 디렉토리 사용</td>
+          </tr>
+          <tr>
+            <td>리소스 충돌</td>
+            <td>포트/DB 충돌 가능</td>
+            <td>충돌 없음</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>멀티 서비스 앱</h2>
+      <p>Conductor는 <strong>한 번에 하나의 서비스만</strong> 테스트 자동화를 지원합니다. 백엔드와 프론트엔드를 동시에 테스트해야 하는 프로젝트는 별도의 저장소 가이드를 참고하세요.</p>
+
+      <div class="page-nav">
+        <a href="/core/slash-commands.html">
+          <span class="label">← 이전</span>
+          <span class="title">슬래시 명령어</span>
+        </a>
+        <a href="/core/todos.html" style="text-align:right;">
+          <span class="label">다음 →</span>
+          <span class="title">할 일 (Todos)</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/nav.js"></script>
+</body>
+</html>

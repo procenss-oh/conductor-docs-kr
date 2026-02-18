@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>할 일 (Todos) - Conductor 한글 문서</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="mobile-header">
+    <button class="menu-btn">☰</button>
+    <span style="margin-left:12px;font-weight:600;">Conductor 한글 문서</span>
+  </div>
+  <div class="sidebar-overlay"></div>
+  <nav class="sidebar"></nav>
+
+  <div class="main">
+    <div class="content">
+      <h1>할 일 (Todos)</h1>
+      <p class="page-desc">머지 전 해야 할 작업 추적</p>
+
+      <p>노트 탭의 할 일 기능을 사용하여 작업을 머지하기 전에 완료해야 할 항목들의 체크리스트를 관리할 수 있습니다.</p>
+
+      <h2>주요 기능</h2>
+      <ul>
+        <li><strong>체크리스트 관리:</strong> 머지 전 필요한 항목들을 체크리스트로 유지</li>
+        <li><strong>차단(Blocking) 메커니즘:</strong> 모든 할 일이 완료될 때까지 워크스페이스가 잠기므로, 불완전한 작업이 실수로 머지되는 것을 방지</li>
+        <li><strong>에이전트 연동:</strong> 작성기(composer)에서 <code>@todos</code> 태그를 사용하여 에이전트에게 할 일 목록을 알려줄 수 있음</li>
+      </ul>
+
+      <div class="callout callout-info">
+        <p><strong>팁:</strong> 채팅에서 <code>@todos</code>를 입력하면 Claude가 할 일 목록을 인식하고 작업을 도와줍니다.</p>
+      </div>
+
+      <div class="page-nav">
+        <a href="/core/testing.html">
+          <span class="label">← 이전</span>
+          <span class="title">테스팅</span>
+        </a>
+        <a href="/faq.html" style="text-align:right;">
+          <span class="label">다음 →</span>
+          <span class="title">자주 묻는 질문</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/nav.js"></script>
+</body>
+</html>

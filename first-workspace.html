@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>첫 번째 워크스페이스 - Conductor 한글 문서</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="mobile-header">
+    <button class="menu-btn">☰</button>
+    <span style="margin-left:12px;font-weight:600;">Conductor 한글 문서</span>
+  </div>
+  <div class="sidebar-overlay"></div>
+  <nav class="sidebar"></nav>
+
+  <div class="main">
+    <div class="content">
+      <h1>첫 번째 워크스페이스</h1>
+      <p class="page-desc">저장소를 추가하고 첫 워크스페이스를 만들어 보세요</p>
+
+      <h2>저장소 추가하기</h2>
+      <p>Conductor를 설치한 후, 로컬 폴더 또는 Git URL에서 첫 번째 저장소를 추가할 수 있습니다. 인터페이스의 "Add Repo" 옵션을 클릭하세요.</p>
+
+      <div class="callout callout-warning">
+        <p><strong>GitHub 인증 필수:</strong> Conductor는 터미널 환경에서 GitHub에 로그인되어 있어야 합니다. <code>gh auth status</code>로 로그인 상태를 확인할 수 있습니다.</p>
+      </div>
+
+      <h2>워크스페이스 생성</h2>
+      <p>저장소가 추가되면 Conductor가 자동으로 새 워크스페이스를 생성합니다. 각 워크스페이스는 Git 저장소의 <strong>격리된 복사본이자 브랜치</strong>로 작동합니다.</p>
+      <p>git으로 추적되는 파일만 복사되지만, 설정 스크립트를 구성하여 환경 설정 파일 등 추가 파일을 포함하고 설치 명령어를 실행할 수 있습니다.</p>
+
+      <h2>추가 워크스페이스 만들기</h2>
+      <p>키보드 단축키 <kbd>⌘</kbd><kbd>⇧</kbd><kbd>N</kbd> 또는 점 세 개(⋯) 메뉴로 새 워크스페이스를 만들 수 있습니다.</p>
+      <p>새 워크스페이스는 다음에서 생성 가능합니다:</p>
+      <ul>
+        <li><strong>특정 브랜치</strong>에서</li>
+        <li><strong>GitHub Pull Request</strong>에서</li>
+        <li><strong>Linear 이슈</strong>에서</li>
+      </ul>
+
+      <h2>다음 단계</h2>
+      <p>워크스페이스 생성 후 두 가지 옵션이 있습니다:</p>
+      <ul>
+        <li><kbd>⌘</kbd><kbd>O</kbd>를 눌러 선호하는 IDE에서 워크스페이스 열기</li>
+        <li>내장된 채팅 기능으로 Claude Code에게 프로젝트 작업 요청하기</li>
+      </ul>
+
+      <div class="page-nav">
+        <a href="/installation.html">
+          <span class="label">← 이전</span>
+          <span class="title">설치</span>
+        </a>
+        <a href="/core/checkpoints.html" style="text-align:right;">
+          <span class="label">다음 →</span>
+          <span class="title">체크포인트</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/nav.js"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>자주 묻는 질문 - Conductor 한글 문서</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="mobile-header">
+    <button class="menu-btn">☰</button>
+    <span style="margin-left:12px;font-weight:600;">Conductor 한글 문서</span>
+  </div>
+  <div class="sidebar-overlay"></div>
+  <nav class="sidebar"></nav>
+
+  <div class="main">
+    <div class="content">
+      <h1>자주 묻는 질문 (FAQ)</h1>
+      <p class="page-desc">Conductor에 대해 자주 묻는 질문과 답변</p>
+
+      <h2>Claude Code / Codex 버전</h2>
+      <p>Conductor는 <strong>자체적으로 Claude Code와 Codex를 번들링</strong>하여 제공합니다. 이 파일들은 Application Support 폴더에 위치하며, 사용자가 직접 수정해서는 안 됩니다.</p>
+
+      <h2>인증 방식</h2>
+      <p>Conductor는 기기에 있는 기존 인증 토큰을 활용합니다. API 키, Claude Pro, 또는 Claude Max 인증 정보를 사용할 수 있으며, <strong>설정(Settings) → Env</strong>에서 기본값을 재정의할 수 있습니다.</p>
+
+      <h2>에이전트 권한</h2>
+      <p>에이전트는 사용자 계정의 <strong>전체 권한으로 실행</strong>되며 샌드박싱(sandboxing, 격리 실행)이 적용되지 않습니다. 파일 접근, 셸 명령어 실행, 시스템 리소스 상호작용이 가능합니다.</p>
+
+      <div class="callout callout-warning">
+        <p><strong>보안 팁:</strong> 추가 보안을 위해 별도의 머신이나 가상 환경에서 사용하는 것을 권장합니다.</p>
+      </div>
+
+      <h2>시스템 프롬프트</h2>
+      <p>Conductor는 <strong>시스템 프롬프트를 주입</strong>하여 Conductor 환경 및 워크스페이스 기능에 대한 컨텍스트를 제공합니다. UI 액션에 의해 추가 프롬프트가 트리거될 수도 있습니다. 이러한 프롬프트는 설정(Settings)에서 커스터마이즈할 수 있습니다.</p>
+
+      <h2>권한 팝업</h2>
+      <p>macOS의 보호 폴더 접근 요청(다운로드, 미리알림 등)은 에이전트나 셸 활동에서 발생하는 것이며, Conductor 자체가 요청하는 것이 아닙니다.</p>
+
+      <h2>비즈니스 모델</h2>
+      <p>현재 Conductor는 <strong>무료</strong>로 제공되며, 시드 투자자의 자금으로 운영됩니다. 향후 팀 협업 기능에 대해 유료화할 계획입니다.</p>
+
+      <h2>에이전트 팀 기능</h2>
+      <p>Claude Code의 실험적 에이전트 팀 기능을 사용하려면 <strong>설정(Settings) → Env</strong>에서 다음 환경 변수를 추가하세요:</p>
+      <pre><code>CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1</code></pre>
+
+      <h2>알려진 문제</h2>
+      <ul>
+        <li>메시지 작성 중 실행 취소(Undo) 기능이 정상 동작하지 않는 경우가 있음</li>
+        <li>창 전환 시 터미널 출력이 간헐적으로 깨져 보일 수 있음</li>
+      </ul>
+
+      <div class="page-nav">
+        <a href="/core/todos.html">
+          <span class="label">← 이전</span>
+          <span class="title">할 일 (Todos)</span>
+        </a>
+        <a href="/index.html" style="text-align:right;">
+          <span class="label">처음으로 →</span>
+          <span class="title">홈</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/nav.js"></script>
+</body>
+</html>

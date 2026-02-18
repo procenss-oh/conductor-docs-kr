@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>디프 뷰어 - Conductor 한글 문서</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="mobile-header">
+    <button class="menu-btn">☰</button>
+    <span style="margin-left:12px;font-weight:600;">Conductor 한글 문서</span>
+  </div>
+  <div class="sidebar-overlay"></div>
+  <nav class="sidebar"></nav>
+
+  <div class="main">
+    <div class="content">
+      <h1>디프 뷰어</h1>
+      <p class="page-desc">Claude가 수정한 코드 변경 사항 확인 및 GitHub 동기화</p>
+
+      <p>Claude가 작업을 완료하면, 디프 뷰어(Diff Viewer) 인터페이스를 통해 코드베이스에 가해진 수정 사항을 확인할 수 있습니다.</p>
+
+      <h2>주요 기능</h2>
+      <ul>
+        <li>Claude가 변경한 모든 파일의 <strong>차이점(diff)을 시각적으로 확인</strong></li>
+        <li>변경 사항을 <strong>GitHub와 동기화</strong></li>
+        <li>PR 머지까지의 <strong>각 단계별 권장 액션</strong> 안내</li>
+      </ul>
+
+      <p>Conductor는 PR을 머지하는 과정에서 취해야 할 각 액션을 추천해줍니다. 디프 뷰어에서 변경 사항을 검토한 후, 제안된 워크플로우에 따라 진행하면 됩니다.</p>
+
+      <div class="page-nav">
+        <a href="/core/checkpoints.html">
+          <span class="label">← 이전</span>
+          <span class="title">체크포인트</span>
+        </a>
+        <a href="/core/mcp.html" style="text-align:right;">
+          <span class="label">다음 →</span>
+          <span class="title">MCP 연동</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/nav.js"></script>
+</body>
+</html>
